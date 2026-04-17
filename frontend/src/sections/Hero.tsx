@@ -4,9 +4,9 @@ import SnakeJourney from "./SnakeJourney";
 
 const ROLES = [
   portfolioData.title,
-  "React Developer",
-  "Node.js Engineer",
-  "Open Source Builder",
+  "Full-Stack Developer",
+  "System Analyst",
+  "Problem Solver",
 ];
 
 const SPEAKING_LINES = [
@@ -154,9 +154,13 @@ export default function Hero({
           position: "relative",
           zIndex: 1,
           paddingTop: "80px",
+          display: "grid",
+          gridTemplateColumns: "1fr 1.2fr",
+          gap: "40px",
+          alignItems: "center",
         }}
       >
-        <div>
+        <div style={{ maxWidth: "520px" }}>
           {/* AI Robot Face — replaces name */}
           <div
             style={{
@@ -552,47 +556,24 @@ export default function Hero({
               view projects
             </a>
           </div>
-
+        </div>
+        <div
+          style={{
+            display: "flex",
+            flexDirection: "column",
+            justifyContent: "center",
+            height: "100%",
+          }}
+        >
           <div
             style={{
-              marginTop: "72px",
-              display: "flex",
-              gap: "40px",
-              borderTop: "1px solid var(--border)",
-              paddingTop: "32px",
-              flexWrap: "wrap",
+              flex: 1,
+              minHeight: "400px",
+              borderRadius: "20px",
+              overflow: "hidden",
             }}
           >
-            {[
-              { label: "years exp.", value: "1+" },
-              { label: "projects", value: "8+" },
-              { label: "location", value: portfolioData.location },
-            ].map(({ label, value }) => (
-              <div key={label}>
-                <div
-                  style={{
-                    fontFamily: "var(--font-display)",
-                    fontSize: "28px",
-                    fontWeight: 800,
-                    color: "var(--accent)",
-                    lineHeight: 1,
-                  }}
-                >
-                  {value}
-                </div>
-                <div
-                  style={{
-                    fontFamily: "var(--font-mono)",
-                    fontSize: "11px",
-                    color: "var(--text-3)",
-                    marginTop: "4px",
-                    letterSpacing: "0.1em",
-                  }}
-                >
-                  {label}
-                </div>
-              </div>
-            ))}
+            <SnakeJourney />
           </div>
         </div>
       </div>

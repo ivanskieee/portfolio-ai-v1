@@ -35,7 +35,7 @@ export default function ChatMessage({ message }: Props) {
         fontFamily: "var(--font-mono)",
         color: isUser ? "var(--text-2)" : "var(--accent)",
       }}>
-        {isUser ? "you" : "ai"}
+        {isUser ? "you" : "L"}
       </div>
 
       {/* Bubble */}

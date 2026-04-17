@@ -29,7 +29,7 @@ export default function Navbar() {
         color: "var(--accent)",
         letterSpacing: "0.1em",
       }}>
-        &lt;portfolio /&gt;
+        &lt;Ivan Brilata /&gt;
       </span>
 
       {/* Nav links */}

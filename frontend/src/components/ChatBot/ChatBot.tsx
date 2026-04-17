@@ -213,7 +213,7 @@ export default function ChatBot({ isOpen, onClose, initialPrompt }: Props) {
               letterSpacing: "0.05em",
             }}
           >
-            portfolio.ai
+            Lantern
           </span>
           <span
             style={{
